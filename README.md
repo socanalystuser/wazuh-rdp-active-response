@@ -1,0 +1,1 @@
+# wazuh-rdp-active-response
