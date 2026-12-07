@@ -1,0 +1,7 @@
+<group name="RDP,">
+  <rule id="100900" level="10" frequency="3" timeframe="120">
+    <if_matched_sid>6122</if_matched_sid>
+    <description>Windows RDP brute force attack detected three failed
+    login attempt from same IP address within 2 minutes</description>
+  </rule>
+</group>
